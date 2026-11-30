@@ -1,16 +1,78 @@
-## Hi there 👋
+<h1 align="center">Shreyans Jain</h1>
 
-<!--
-**ShreyansJain04/ShreyansJain04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Machine learning · Quant · Computer vision</b><br>
+  B.Tech EE + Minor in AI, <b>IIT Gandhinagar</b> '26
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://shreyansjain04.github.io"><img alt="Website" src="https://img.shields.io/badge/Website-shreyansjain04.github.io-0A66C2?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://shreyansjain04.github.io/assets/pdf/CVShreyansJain.pdf"><img alt="CV" src="https://img.shields.io/badge/CV-PDF-B31B1B?style=flat-square&logo=readthedocs&logoColor=white"></a>
+  <a href="https://scholar.google.com/citations?user=e153ofkAAAAJ"><img alt="Google Scholar" src="https://img.shields.io/badge/Google_Scholar-papers-4285F4?style=flat-square&logo=googlescholar&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/shreyans-jain-1b56aa247"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:shreyans.jain@alumni.iitgn.ac.in"><img alt="Email" src="https://img.shields.io/badge/Email-say_hi-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+I build machine-learning systems: deep learning for **medical ultrasound**, **satellite imagery** and **generative models**, through research at IIT Gandhinagar, IISc Bangalore and Purdue.
+
+Most of my research has been about images that are hard to read: ultrasound scans corrupted by therapy fields, diffusion models that need to forget, and satellite scenes you want to query in plain English.
+
+### Highlights
+
+- 🥈 **2× Silver, Inter-IIT Tech Meet** as team lead: Adobe Research (13.0) and ISRO (14.0)
+- 📄 **TMLR 2026** journal paper on diffusion-model unlearning, plus four conference papers
+- 📜 **Two published Indian patents** in ultrasound imaging
+- 🏆 **Amazon ML Challenge 2024**: rank 52 of ~80k teams (top 0.1%)
+
+### Selected work
+
+| Project | What it does | Links |
+|---|---|---|
+| **GeoNLI** | Ask satellite imagery questions in plain English: grounding, captioning and VQA with a Refine–Generate–Filter–Reason pipeline. Silver at Inter-IIT 14.0 (ISRO). | [write-up](https://shreyansjain04.github.io/projects/geonli/) · [code](https://github.com/Umang-Shikarvar/GeoNLI) |
+| **Variational Diffusion Unlearning** | Erases classes and styles from a trained diffusion model using only the data to forget. *TMLR 2026.* | [write-up](https://shreyansjain04.github.io/projects/vdu/) |
+| **Real-time streak suppression** | Two-stage U-Net + Fourier attention removes therapy artifacts from ultrasound at 440+ FPS. Became a patent. | [write-up](https://shreyansjain04.github.io/projects/streak-suppression/) · [code](https://github.com/agarwal-mihir/Fourier-StreakNet) |
+| **AI-generated image detection** | LeViT + neighbouring-pixel features to tell real from generated, with VLM explanations of the artifacts. Most accurate among IITs at Inter-IIT 13.0 (Adobe). | [write-up](https://shreyansjain04.github.io/projects/ai-image-detection/) · [code](https://github.com/ShreyansJain04/AI-Image-Detection-Artifact-Identification) |
+| **BubbleSeg** | Segments histotripsy bubble clouds in B-mode ultrasound with an EfficientNet U-Net and Dice-Focal loss. | [write-up](https://shreyansjain04.github.io/projects/bubbleseg/) · [code](https://github.com/ShreyansJain04/BubbleSegmentation) |
+| **GeoTutor** | GIS tutoring assistant with hybrid RAG (BM25 + dense + reranking), citations on every answer and spaced repetition. Built at Purdue. | [write-up](https://shreyansjain04.github.io/projects/geotutor/) |
+| **FinDocs** | Parses financial filings, scores FinBERT sentiment per chunk and answers questions with hybrid retrieval. | [write-up](https://shreyansjain04.github.io/projects/findocs/) · [code](https://github.com/ShreyansJain04/FinDocs) |
+| **VAE on FPGA** | 16-bit fixed-point variational autoencoder for MNIST on a Nexys 4, checked against PyTorch. | [write-up](https://shreyansjain04.github.io/projects/fpga-vae/) |
+
+→ [All projects](https://shreyansjain04.github.io/projects/) · [Publications](https://shreyansjain04.github.io/publications/)
+
+### Publications
+
+- **Unlearning in Diffusion Models under Data Constraints: A Variational Inference Approach** — *TMLR*, 2026
+- **WavShadow: Wavelet Based Shadow Segmentation and Removal** — *ICVGIP*, 2024
+- **Suppressing Streak Artifacts in Ultrasound Images during Therapy Guidance by a Hybrid U-Net and Enhanced Masked Autoencoder** — *ISTU*, 2024
+- **Suppressing Streak Artifacts Generated by the Interference of Imaging and Therapy Fields** — *IEEE SAUS*, 2024
+- **Reconstruction of Ultrasound Super-Resolution Images using a Hybrid Attention-based U-Net applied to Sparse Data** — *ISTU*, 2024
+
+### Latest from the blog
+
+<!-- BLOG-POST-LIST:START -->
+- [Making a Diffusion Model Forget, Without the Training Data](https://shreyansjain04.github.io/blog/2026/variational-diffusion-unlearning/)
+- [How we won silver at Inter-IIT 14.0 with 1/5th the compute](https://shreyansjain04.github.io/blog/2025/geonli-refine-generate-filter-reason/)
+- [Mapping Blood Vessels from a Few Hundred Ultrasound Frames](https://shreyansjain04.github.io/blog/2025/vascflexmap-microvascular-ultrasound/)
+<!-- BLOG-POST-LIST:END -->
+
+→ [Read the blog](https://shreyansjain04.github.io/blog/)
+
+### Toolbox
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+  <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black">
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+  <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white">
+  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
+  <img alt="kdb+/q" src="https://img.shields.io/badge/kdb%2B%2Fq-1E78B3?style=flat-square">
+  <img alt="C/C++" src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white">
+  <img alt="Verilog" src="https://img.shields.io/badge/Verilog%20%2F%20FPGA-555555?style=flat-square">
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+</p>
+
+<sub>Outside work: national sailing squad (2021), swimming and water polo.</sub>
