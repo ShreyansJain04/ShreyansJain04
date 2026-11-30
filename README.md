@@ -1,55 +1,65 @@
-<h1 align="center">Shreyans Jain</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Shreyans Jain — I teach machines to read images that are hard to read." src="assets/banner-light.svg" width="100%">
+</picture>
 
 <p align="center">
-  <b>Machine learning · Quant · Computer vision</b><br>
-  B.Tech EE + Minor in AI, <b>IIT Gandhinagar</b> '26
+  <a href="https://shreyansjain04.github.io"><b>Website</b></a> ·
+  <a href="https://shreyansjain04.github.io/assets/pdf/CVShreyansJain.pdf"><b>CV</b></a> ·
+  <a href="https://scholar.google.com/citations?user=e153ofkAAAAJ"><b>Google Scholar</b></a> ·
+  <a href="https://www.linkedin.com/in/shreyans-jain-1b56aa247"><b>LinkedIn</b></a> ·
+  <a href="mailto:shreyans.jain@alumni.iitgn.ac.in"><b>Email</b></a>
 </p>
 
-<p align="center">
-  <a href="https://shreyansjain04.github.io"><img alt="Website" src="https://img.shields.io/badge/Website-shreyansjain04.github.io-0A66C2?style=flat-square&logo=googlechrome&logoColor=white"></a>
-  <a href="https://shreyansjain04.github.io/assets/pdf/CVShreyansJain.pdf"><img alt="CV" src="https://img.shields.io/badge/CV-PDF-B31B1B?style=flat-square&logo=readthedocs&logoColor=white"></a>
-  <a href="https://scholar.google.com/citations?user=e153ofkAAAAJ"><img alt="Google Scholar" src="https://img.shields.io/badge/Google_Scholar-papers-4285F4?style=flat-square&logo=googlescholar&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/shreyans-jain-1b56aa247"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:shreyans.jain@alumni.iitgn.ac.in"><img alt="Email" src="https://img.shields.io/badge/Email-say_hi-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
-</p>
+Ultrasound scans corrupted by the therapy beam. Satellite scenes you want to question in plain English. Diffusion models that have to forget what they saw. That's the kind of problem I like: **the signal is there, but the model has to work to read it.**
 
----
+I studied Electrical Engineering (Minor in AI) at **IIT Gandhinagar** ('26) and did research at the MUSE Lab (IITGN), **IISc Bangalore** and **Purdue**.
 
-I build machine-learning systems: deep learning for **medical ultrasound**, **satellite imagery** and **generative models**, through research at IIT Gandhinagar, IISc Bangalore and Purdue.
+<table>
+  <tr>
+    <td align="center"><b>2× Silver</b><br><sub>Inter-IIT Tech Meet, as team lead<br>(Adobe 13.0 · ISRO 14.0)</sub></td>
+    <td align="center"><b>TMLR 2026</b><br><sub>journal paper on diffusion unlearning<br>+ 4 conference papers</sub></td>
+    <td align="center"><b>2 patents</b><br><sub>published Indian patents<br>in ultrasound imaging</sub></td>
+    <td align="center"><b>Top 0.1%</b><br><sub>Amazon ML Challenge 2024<br>rank 52 of ~80k teams</sub></td>
+  </tr>
+</table>
 
-Most of my research has been about images that are hard to read: ultrasound scans corrupted by therapy fields, diffusion models that need to forget, and satellite scenes you want to query in plain English.
+## Selected work
 
-### Highlights
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://shreyansjain04.github.io/projects/geonli/"><img src="assets/geonli.jpg" alt="GeoNLI interface answering questions about an airport satellite image"></a>
+      <h3>GeoNLI</h3>
+      Ask a satellite image questions in plain English: find objects, caption scenes, answer yes/no. I led the team to <b>Silver at Inter-IIT 14.0 (ISRO)</b> on a fifth of the compute.<br>
+      <a href="https://shreyansjain04.github.io/projects/geonli/">Write-up</a> · <a href="https://github.com/Umang-Shikarvar/GeoNLI">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://shreyansjain04.github.io/projects/vdu/"><img src="assets/vdu.jpg" alt="Variational Diffusion Unlearning method diagram"></a>
+      <h3>Variational Diffusion Unlearning</h3>
+      Erase a class or a style from a trained diffusion model using only the data you want forgotten, without the original training set. <b>TMLR 2026.</b><br>
+      <a href="https://shreyansjain04.github.io/projects/vdu/">Write-up</a> · <a href="https://shreyansjain04.github.io/blog/2026/variational-diffusion-unlearning/">Blog post</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://shreyansjain04.github.io/projects/streak-suppression/"><img src="assets/streak-suppression.jpg" alt="Ultrasound image before and after streak removal"></a>
+      <h3>Real-time streak suppression</h3>
+      Removes the streaks a therapy beam leaves on guidance ultrasound at <b>440+ FPS</b>, fast enough for live use. Became a <b>patent</b>.<br>
+      <a href="https://shreyansjain04.github.io/projects/streak-suppression/">Write-up</a> · <a href="https://github.com/agarwal-mihir/Fourier-StreakNet">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://shreyansjain04.github.io/projects/bubbleseg/"><img src="assets/bubbleseg.jpg" alt="Bubble-cloud segmentation results across pulse counts"></a>
+      <h3>BubbleSeg</h3>
+      Segments histotripsy bubble clouds in B-mode ultrasound so the ablation can be tracked during treatment. Mean IoU 0.838 with a 7.9M-parameter model, with Prof. Kenneth Bader (UChicago).<br>
+      <a href="https://shreyansjain04.github.io/projects/bubbleseg/">Write-up</a> · <a href="https://github.com/ShreyansJain04/BubbleSegmentation">Code</a>
+    </td>
+  </tr>
+</table>
 
-- 🥈 **2× Silver, Inter-IIT Tech Meet** as team lead: Adobe Research (13.0) and ISRO (14.0)
-- 📄 **TMLR 2026** journal paper on diffusion-model unlearning, plus four conference papers
-- 📜 **Two published Indian patents** in ultrasound imaging
-- 🏆 **Amazon ML Challenge 2024**: rank 52 of ~80k teams (top 0.1%)
+**More:** [AI-generated image detection](https://github.com/ShreyansJain04/AI-Image-Detection-Artifact-Identification) (Silver, Inter-IIT 13.0, Adobe) · [FinDocs](https://github.com/ShreyansJain04/FinDocs) (financial-filings RAG) · [Solar panels from satellite imagery](https://github.com/ShreyansJain04/AI-for-Satellite-Imaging) · [VAE on an FPGA](https://shreyansjain04.github.io/projects/fpga-vae/) · [all projects →](https://shreyansjain04.github.io/projects/)
 
-### Selected work
-
-| Project | What it does | Links |
-|---|---|---|
-| **GeoNLI** | Ask satellite imagery questions in plain English: grounding, captioning and VQA with a Refine–Generate–Filter–Reason pipeline. Silver at Inter-IIT 14.0 (ISRO). | [write-up](https://shreyansjain04.github.io/projects/geonli/) · [code](https://github.com/Umang-Shikarvar/GeoNLI) |
-| **Variational Diffusion Unlearning** | Erases classes and styles from a trained diffusion model using only the data to forget. *TMLR 2026.* | [write-up](https://shreyansjain04.github.io/projects/vdu/) |
-| **Real-time streak suppression** | Two-stage U-Net + Fourier attention removes therapy artifacts from ultrasound at 440+ FPS. Became a patent. | [write-up](https://shreyansjain04.github.io/projects/streak-suppression/) · [code](https://github.com/agarwal-mihir/Fourier-StreakNet) |
-| **AI-generated image detection** | LeViT + neighbouring-pixel features to tell real from generated, with VLM explanations of the artifacts. Most accurate among IITs at Inter-IIT 13.0 (Adobe). | [write-up](https://shreyansjain04.github.io/projects/ai-image-detection/) · [code](https://github.com/ShreyansJain04/AI-Image-Detection-Artifact-Identification) |
-| **BubbleSeg** | Segments histotripsy bubble clouds in B-mode ultrasound with an EfficientNet U-Net and Dice-Focal loss. | [write-up](https://shreyansjain04.github.io/projects/bubbleseg/) · [code](https://github.com/ShreyansJain04/BubbleSegmentation) |
-| **GeoTutor** | GIS tutoring assistant with hybrid RAG (BM25 + dense + reranking), citations on every answer and spaced repetition. Built at Purdue. | [write-up](https://shreyansjain04.github.io/projects/geotutor/) |
-| **FinDocs** | Parses financial filings, scores FinBERT sentiment per chunk and answers questions with hybrid retrieval. | [write-up](https://shreyansjain04.github.io/projects/findocs/) · [code](https://github.com/ShreyansJain04/FinDocs) |
-| **VAE on FPGA** | 16-bit fixed-point variational autoencoder for MNIST on a Nexys 4, checked against PyTorch. | [write-up](https://shreyansjain04.github.io/projects/fpga-vae/) |
-
-→ [All projects](https://shreyansjain04.github.io/projects/) · [Publications](https://shreyansjain04.github.io/publications/)
-
-### Publications
-
-- **Unlearning in Diffusion Models under Data Constraints: A Variational Inference Approach** — *TMLR*, 2026
-- **WavShadow: Wavelet Based Shadow Segmentation and Removal** — *ICVGIP*, 2024
-- **Suppressing Streak Artifacts in Ultrasound Images during Therapy Guidance by a Hybrid U-Net and Enhanced Masked Autoencoder** — *ISTU*, 2024
-- **Suppressing Streak Artifacts Generated by the Interference of Imaging and Therapy Fields** — *IEEE SAUS*, 2024
-- **Reconstruction of Ultrasound Super-Resolution Images using a Hybrid Attention-based U-Net applied to Sparse Data** — *ISTU*, 2024
-
-### Latest from the blog
+## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
 - [Making a Diffusion Model Forget, Without the Training Data](https://shreyansjain04.github.io/blog/2026/variational-diffusion-unlearning/)
@@ -57,22 +67,26 @@ Most of my research has been about images that are hard to read: ultrasound scan
 - [Mapping Blood Vessels from a Few Hundred Ultrasound Frames](https://shreyansjain04.github.io/blog/2025/vascflexmap-microvascular-ultrasound/)
 <!-- BLOG-POST-LIST:END -->
 
-→ [Read the blog](https://shreyansjain04.github.io/blog/)
+<details>
+<summary><b>Publications</b></summary>
+<br>
 
-### Toolbox
+- **Unlearning in Diffusion Models under Data Constraints: A Variational Inference Approach** — *TMLR*, 2026
+- **WavShadow: Wavelet Based Shadow Segmentation and Removal** — *ICVGIP*, 2024
+- **Suppressing Streak Artifacts in Ultrasound Images during Therapy Guidance by a Hybrid U-Net and Enhanced Masked Autoencoder** — *ISTU*, 2024
+- **Suppressing Streak Artifacts Generated by the Interference of Imaging and Therapy Fields** — *IEEE SAUS*, 2024
+- **Reconstruction of Ultrasound Super-Resolution Images using a Hybrid Attention-based U-Net applied to Sparse Data** — *ISTU*, 2024
 
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
-  <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black">
-  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
-  <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white">
-  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
-  <img alt="kdb+/q" src="https://img.shields.io/badge/kdb%2B%2Fq-1E78B3?style=flat-square">
-  <img alt="C/C++" src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white">
-  <img alt="Verilog" src="https://img.shields.io/badge/Verilog%20%2F%20FPGA-555555?style=flat-square">
-  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-</p>
+[Full list with links →](https://shreyansjain04.github.io/publications/)
+</details>
 
-<sub>Outside work: national sailing squad (2021), swimming and water polo.</sub>
+<details>
+<summary><b>Toolbox</b></summary>
+<br>
+
+**ML:** PyTorch · Hugging Face · scikit-learn · OpenCV · LoRA/QLoRA · RAG (FAISS, BM25, rerankers)<br>
+**Data & quant:** NumPy · pandas · kdb+/q · Streamlit<br>
+**Systems:** C/C++ · Verilog/FPGA · STM32 · Docker · Linux
+</details>
+
+<sub>Also: HackRush CTF winner · national sailing squad (2021) · swimming and water polo.</sub>
