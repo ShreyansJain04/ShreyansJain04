@@ -61,8 +61,7 @@ I studied Electrical Engineering (Minor in AI) at **IIT Gandhinagar** ('26) and 
 
 ## Latest writing
 
-<!-- BLOG-POST-LIST:START -->
-- [Making a Diffusion Model Forget, Without the Training Data](https://shreyansjain04.github.io/blog/2026/variational-diffusion-unlearning/)
+<!-- BLOG-POST-LIST:START -->- [Making a Diffusion Model Forget, Without the Training Data](https://shreyansjain04.github.io/blog/2026/variational-diffusion-unlearning/)
 - [How we won silver at Inter-IIT 14.0 with 1/5th the compute](https://shreyansjain04.github.io/blog/2025/geonli-refine-generate-filter-reason/)
 - [Mapping Blood Vessels from a Few Hundred Ultrasound Frames](https://shreyansjain04.github.io/blog/2025/vascflexmap-microvascular-ultrasound/)
 <!-- BLOG-POST-LIST:END -->
